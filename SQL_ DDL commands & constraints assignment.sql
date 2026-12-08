@@ -79,7 +79,7 @@ alter TABLE departments MODIFY COLUMN department_name VARCHAR (100) not null;
 
 # Establish a mechanism to automatically generate unique identifiers for each location, ensuring that they are incremented sequentially.
 
-alter TABLE location MODIFY COLUMN Location_ID int AUTO_INCREMENT PRIMARY KEY;
+alter TABLE location MODIFY COLUMN Location_ID int UNIQUE;
 
 # Implement constraints to prevent the insertion of null and duplicate locations.
  ALTER TABLE location MODIFY COLUMN Location VARCHAR(30) not NULL UNIQUE;
