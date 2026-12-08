@@ -77,7 +77,7 @@ alter TABLE departments MODIFY COLUMN department_ID;
 # Set up constraints on the "department_name" to avoid duplicate and null entries.
 alter TABLE departments MODIFY COLUMN department_name VARCHAR (100) not null;
 
-# Establish a mechanism to automatically generate unique identifiers for each location, ensuring that they are incremented sequentially.
+#Establish a mechanism to automatically generate unique identifiers for each location, ensuring that they are incremented sequentially.
 
 alter TABLE location MODIFY COLUMN Location_ID int UNIQUE;
 
